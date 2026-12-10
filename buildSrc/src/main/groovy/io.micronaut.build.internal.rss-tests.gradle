@@ -3,9 +3,6 @@ plugins {
 }
 
 // Shared setup of the test-suite* projects backing the snippet:: macros of the guide.
-repositories {
-    mavenCentral()
-}
 
 tasks.withType(Test).configureEach {
     useJUnitPlatform()
