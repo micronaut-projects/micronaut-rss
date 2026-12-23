@@ -27,4 +27,6 @@ class ItunesPodcastFeedProviderTest(@Client("/") client: HttpClient):
     assertTrue(rss.contains("<itunes:episodeType>trailer</itunes:episodeType>"))
     assertTrue(rss.contains("<title>S02 EP04 Mt. Hood, Oregon</title>"))
     assertTrue(rss.contains("<itunes:duration>17:04</itunes:duration>"))
+    assertTrue(rss.contains("<copyright>℗ &amp; © 2017 John Appleseed</copyright>"))
+    assertTrue(rss.contains("<content:encoded>We check out this powerfully scenic hike"))
     assertEquals(9, rss.split("<item>", -1).length - 1)
