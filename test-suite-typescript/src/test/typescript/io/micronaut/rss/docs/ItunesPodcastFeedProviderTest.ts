@@ -16,7 +16,8 @@ const EXPECTED = [
     '<itunes:category text="Outdoor"',
     "<itunes:episodeType>trailer</itunes:episodeType>",
     "<title>S02 EP04 Mt. Hood, Oregon</title>",
-    "<itunes:duration>17:04</itunes:duration>"
+    "<itunes:duration>17:04</itunes:duration>",
+    "<content:encoded>We check out this powerfully scenic hike"
 ];
 
 @Property({ name: "spec.name", value: "ItunesPodcastFeedProviderTest" })

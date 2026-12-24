@@ -215,7 +215,6 @@ export class ItunesPodcastFeedProvider implements RssFeedProvider.Required {
                         .pubDate(ZonedDateTime.of(LocalDateTime.of(2017, 4, 19, 1, 15, 0), ZoneId.of("GMT")))
                         .duration("23:59")
                         .explicit(false)
-                        .contentEncoded("The Sunset Explorers share tips, techniques and recommendations for great hikes and adventures around the United States. Listen on <a href=\"https://www.apple.com/itunes/podcasts/\">Apple Podcasts</a>")
                         .build()).build();
     }
 
